@@ -1,0 +1,28 @@
+{
+  "problems": [
+    {
+      "title": "1. const Basics",
+      "description": "Use const for values that should never be reassigned.",
+      "solutions": [
+        {
+          "description": "Declare a constant",
+          "code": "const siteName = \"Snippet Vault\";\nconsole.log(siteName);"
+        },
+        {
+          "description": "Mutate objects safely",
+          "code": "const profile = { name: \"Ava\", role: \"Engineer\" };\nprofile.role = \"Lead\";\nconsole.log(profile);"
+        }
+      ]
+    },
+    {
+      "title": "2. const in Loops",
+      "description": "const works with block scope to keep values predictable.",
+      "solutions": [
+        {
+          "description": "Use const inside a loop",
+          "code": "const values = [1, 2, 3];\nfor (const value of values) {\n  console.log(value * 2);\n}"
+        }
+      ]
+    }
+  ]
+}
