@@ -1,0 +1,24 @@
+{
+  "problems": [
+    {
+      "title": "1. var Scope",
+      "description": "var is function-scoped, so it can be accessed outside of block statements.",
+      "solutions": [
+        {
+          "description": "Block vs function scope",
+          "code": "function example() {\n  if (true) {\n    var message = \"Hello\";\n  }\n  console.log(message);\n}\nexample();"
+        }
+      ]
+    },
+    {
+      "title": "2. var Hoisting",
+      "description": "Declarations with var are hoisted to the top of their scope.",
+      "solutions": [
+        {
+          "description": "Hoisting in action",
+          "code": "console.log(count); // undefined\nvar count = 5;\nconsole.log(count);"
+        }
+      ]
+    }
+  ]
+}
